@@ -1,0 +1,9 @@
+opencv-python
+tensorflow
+torch
+librosa
+numpy
+pandas
+requests
+flask
+matplotlib
